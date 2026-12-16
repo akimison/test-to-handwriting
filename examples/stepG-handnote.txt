@@ -1,0 +1,18 @@
+手写笔迹实验页（阶段 G）：汉字、字母数字与数学公式统一走笔画序列
+
+一、汉字笔画：每一个汉字按书写中轴拆成若干笔，沿笔顺画出线条，再加上轻微的抖动与压感。字形不再依赖手写字体的轮廓，字的粗细也不再忽大忽小。
+
+二、英文与数字：Handwriting 的字母按笔画顺序逐笔绘制，设 x=2.5，y=-1.75，则 x+y=0.75。
+
+三、微积分：若函数在闭区间上连续，则
+$$\int_a^b f(x)\,dx = F(b)-F(a)$$
+高斯积分 $\int_0^{\infty} e^{-x^2}dx=\frac{\sqrt{\pi}}{2}$，而 $F'(x)=f(x)$。
+
+四、矩阵与方程组：
+$$A=\begin{pmatrix}1&2\\3&4\end{pmatrix},\quad \det(A)=1\times4-2\times3=-2$$
+$$\begin{cases} x+y+z=1\\ x-y=2\\ 2x+y-z=0\end{cases}$$
+
+五、级数与积分：
+$$\sum_{n=1}^{\infty}\frac{1}{n^2}=\frac{\pi^2}{6},\quad \oint_{\partial\Omega}\mathbf{F}\cdot d\mathbf{l}=\iint_\Omega(\nabla\times\mathbf{F})\cdot d\mathbf{S}$$
+
+六、结论：笔迹只是表现形式，内容依然准确清晰。

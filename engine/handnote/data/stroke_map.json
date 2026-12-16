@@ -1,0 +1,1046 @@
+{
+ "note": "chamfer 匹配 + duplex 双线合并 + stepG 目视修正（ASCII 统一 futural）+ stepK 补 ^ _ ~ { }",
+ "map": {
+  "!": {
+   "font": "futural",
+   "key": "!",
+   "chamfer": 0.0099,
+   "margin": 0.0008,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was symbolic/!)"
+  },
+  "\"": {
+   "font": "symbolic",
+   "key": "\"",
+   "chamfer": 0.0115,
+   "margin": 0.1402,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "'": {
+   "font": "symbolic",
+   "key": "'",
+   "chamfer": 0.0138,
+   "margin": 0.0435,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "(": {
+   "font": "futural",
+   "key": "(",
+   "chamfer": 0.0264,
+   "margin": 0.0001,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was rowmand/()"
+  },
+  ")": {
+   "font": "futural",
+   "key": ")",
+   "chamfer": 0.0242,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was cursive/))"
+  },
+  "*": {
+   "font": "futural",
+   "key": "*",
+   "chamfer": 0.0237,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was scripts/*)"
+  },
+  "+": {
+   "font": "futural",
+   "key": "+",
+   "chamfer": 0.0585,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was cursive/+)"
+  },
+  ",": {
+   "font": "futural",
+   "key": ",",
+   "chamfer": 0.0616,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was greeks/,)"
+  },
+  "-": {
+   "font": "futural",
+   "key": "-",
+   "chamfer": 0.0214,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was cursive/-)"
+  },
+  ".": {
+   "font": "futural",
+   "key": ".",
+   "chamfer": 0.0019,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was futuram/.)"
+  },
+  "/": {
+   "font": "futural",
+   "key": "/",
+   "chamfer": 0.0163,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was cursive//)"
+  },
+  "0": {
+   "font": "futural",
+   "key": "0",
+   "chamfer": 0.0481,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was cursive/0)"
+  },
+  "1": {
+   "font": "futural",
+   "key": "1",
+   "chamfer": 0.0378,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was greekc/1)"
+  },
+  "2": {
+   "font": "futural",
+   "key": "2",
+   "chamfer": 0.0306,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was futuram/2)"
+  },
+  "3": {
+   "font": "futural",
+   "key": "3",
+   "chamfer": 0.0278,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was greekc/3)"
+  },
+  "4": {
+   "font": "futural",
+   "key": "4",
+   "chamfer": 0.0296,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was futuram/4)"
+  },
+  "5": {
+   "font": "futural",
+   "key": "5",
+   "chamfer": 0.0282,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was cursive/5)"
+  },
+  "6": {
+   "font": "futural",
+   "key": "6",
+   "chamfer": 0.0296,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was cursive/6)"
+  },
+  "7": {
+   "font": "futural",
+   "key": "7",
+   "chamfer": 0.0341,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was greekc/7)"
+  },
+  "8": {
+   "font": "futural",
+   "key": "8",
+   "chamfer": 0.029,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was greekc/8)"
+  },
+  "9": {
+   "font": "futural",
+   "key": "9",
+   "chamfer": 0.0306,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was cursive/9)"
+  },
+  ":": {
+   "font": "futural",
+   "key": ":",
+   "chamfer": 0.0721,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was greeks/:)"
+  },
+  ";": {
+   "font": "futural",
+   "key": ";",
+   "chamfer": 0.0697,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was cursive/;)"
+  },
+  "<": {
+   "font": "futural",
+   "key": "<",
+   "chamfer": 0.0289,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was cursive/<)"
+  },
+  "=": {
+   "font": "futural",
+   "key": "=",
+   "chamfer": 0.0474,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was futuram/=)"
+  },
+  ">": {
+   "font": "futural",
+   "key": ">",
+   "chamfer": 0.0266,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was cursive/>)"
+  },
+  "?": {
+   "font": "futural",
+   "key": "?",
+   "chamfer": 0.0391,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was cursive/?)"
+  },
+  "A": {
+   "font": "futural",
+   "key": "A",
+   "chamfer": 0.0498,
+   "margin": 0.0025,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was scriptc/A)"
+  },
+  "B": {
+   "font": "futural",
+   "key": "B",
+   "chamfer": 0.0415,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was futuram/B)"
+  },
+  "C": {
+   "font": "futural",
+   "key": "C",
+   "chamfer": 0.0299,
+   "margin": 0.0029,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesib/C)"
+  },
+  "D": {
+   "font": "futural",
+   "key": "D",
+   "chamfer": 0.0483,
+   "margin": 0.0153,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was scriptc/D)"
+  },
+  "E": {
+   "font": "futural",
+   "key": "E",
+   "chamfer": 0.0534,
+   "margin": 0.0017,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was scriptc/E)"
+  },
+  "F": {
+   "font": "futural",
+   "key": "F",
+   "chamfer": 0.0482,
+   "margin": 0.0073,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was symbolic/F)"
+  },
+  "G": {
+   "font": "futural",
+   "key": "G",
+   "chamfer": 0.031,
+   "margin": 0.0015,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesib/G)"
+  },
+  "H": {
+   "font": "futural",
+   "key": "H",
+   "chamfer": 0.0489,
+   "margin": 0.0052,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesr/H)"
+  },
+  "I": {
+   "font": "futural",
+   "key": "I",
+   "chamfer": 0.0333,
+   "margin": 0.0132,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesi/I)"
+  },
+  "J": {
+   "font": "futural",
+   "key": "J",
+   "chamfer": 0.0429,
+   "margin": 0.0035,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesr/J)"
+  },
+  "K": {
+   "font": "futural",
+   "key": "K",
+   "chamfer": 0.0522,
+   "margin": 0.0006,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was gothgrt/K)"
+  },
+  "L": {
+   "font": "futural",
+   "key": "L",
+   "chamfer": 0.0585,
+   "margin": 0.0008,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesib/L)"
+  },
+  "M": {
+   "font": "futural",
+   "key": "M",
+   "chamfer": 0.0368,
+   "margin": 0.0048,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was scriptc/M)"
+  },
+  "N": {
+   "font": "futural",
+   "key": "N",
+   "chamfer": 0.0451,
+   "margin": 0.0073,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was gothgrt/N)"
+  },
+  "O": {
+   "font": "futural",
+   "key": "O",
+   "chamfer": 0.0505,
+   "margin": 0.0016,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesib/O)"
+  },
+  "P": {
+   "font": "futural",
+   "key": "P",
+   "chamfer": 0.0405,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was cursive/P)"
+  },
+  "Q": {
+   "font": "futural",
+   "key": "Q",
+   "chamfer": 0.0406,
+   "margin": 0.0014,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesi/Q)"
+  },
+  "R": {
+   "font": "futural",
+   "key": "R",
+   "chamfer": 0.0438,
+   "margin": 0.001,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was gothitt/R)"
+  },
+  "S": {
+   "font": "futural",
+   "key": "S",
+   "chamfer": 0.0522,
+   "margin": 0.0017,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was gothitt/S)"
+  },
+  "T": {
+   "font": "futural",
+   "key": "T",
+   "chamfer": 0.0367,
+   "margin": 0.0033,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesr/T)"
+  },
+  "U": {
+   "font": "futural",
+   "key": "U",
+   "chamfer": 0.0344,
+   "margin": 0.0114,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesib/U)"
+  },
+  "V": {
+   "font": "futural",
+   "key": "V",
+   "chamfer": 0.0361,
+   "margin": 0.003,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesr/V)"
+  },
+  "W": {
+   "font": "futural",
+   "key": "W",
+   "chamfer": 0.0338,
+   "margin": 0.0095,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesr/W)"
+  },
+  "X": {
+   "font": "futural",
+   "key": "X",
+   "chamfer": 0.0624,
+   "margin": 0.0002,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was gothgrt/X)"
+  },
+  "Y": {
+   "font": "futural",
+   "key": "Y",
+   "chamfer": 0.0366,
+   "margin": 0.0039,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesi/Y)"
+  },
+  "Z": {
+   "font": "futural",
+   "key": "Z",
+   "chamfer": 0.0436,
+   "margin": 0.008,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesr/Z)"
+  },
+  "[": {
+   "font": "futural",
+   "key": "[",
+   "chamfer": 0.0521,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was cursive/[)"
+  },
+  "]": {
+   "font": "futural",
+   "key": "]",
+   "chamfer": 0.0459,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was cursive/])"
+  },
+  "a": {
+   "font": "futural",
+   "key": "a",
+   "chamfer": 0.0354,
+   "margin": 0.0048,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesr/a)"
+  },
+  "b": {
+   "font": "futural",
+   "key": "b",
+   "chamfer": 0.0296,
+   "margin": 0.0046,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesi/b)"
+  },
+  "c": {
+   "font": "futural",
+   "key": "c",
+   "chamfer": 0.0425,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "d": {
+   "font": "futural",
+   "key": "d",
+   "chamfer": 0.0404,
+   "margin": 0.0021,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesi/d)"
+  },
+  "e": {
+   "font": "futural",
+   "key": "e",
+   "chamfer": 0.0348,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "f": {
+   "font": "futural",
+   "key": "f",
+   "chamfer": 0.0392,
+   "margin": 0.0112,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesi/f)"
+  },
+  "g": {
+   "font": "futural",
+   "key": "g",
+   "chamfer": 0.0411,
+   "margin": 0.0012,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was gothitt/g)"
+  },
+  "h": {
+   "font": "futural",
+   "key": "h",
+   "chamfer": 0.0464,
+   "margin": 0.0011,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesi/h)"
+  },
+  "i": {
+   "font": "futural",
+   "key": "i",
+   "chamfer": 0.0315,
+   "margin": 0.0122,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesi/i)"
+  },
+  "j": {
+   "font": "futural",
+   "key": "j",
+   "chamfer": 0.0513,
+   "margin": 0.0034,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesr/j)"
+  },
+  "k": {
+   "font": "futural",
+   "key": "k",
+   "chamfer": 0.0427,
+   "margin": 0.0077,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was gothitt/k)"
+  },
+  "l": {
+   "font": "futural",
+   "key": "l",
+   "chamfer": 0.0311,
+   "margin": 0.0072,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesi/l)"
+  },
+  "m": {
+   "font": "futural",
+   "key": "m",
+   "chamfer": 0.0426,
+   "margin": 0.0003,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was gothgrt/m)"
+  },
+  "n": {
+   "font": "futural",
+   "key": "n",
+   "chamfer": 0.0391,
+   "margin": 0.0014,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was gothitt/n)"
+  },
+  "o": {
+   "font": "futural",
+   "key": "o",
+   "chamfer": 0.0312,
+   "margin": 0.0065,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was greeks/o)"
+  },
+  "p": {
+   "font": "futural",
+   "key": "p",
+   "chamfer": 0.0459,
+   "margin": 0.01,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was gothitt/p)"
+  },
+  "q": {
+   "font": "futural",
+   "key": "q",
+   "chamfer": 0.0375,
+   "margin": 0.0009,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesi/q)"
+  },
+  "r": {
+   "font": "futural",
+   "key": "r",
+   "chamfer": 0.0406,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "s": {
+   "font": "futural",
+   "key": "s",
+   "chamfer": 0.047,
+   "margin": 0.0026,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesib/s)"
+  },
+  "t": {
+   "font": "futural",
+   "key": "t",
+   "chamfer": 0.0343,
+   "margin": 0.0035,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesi/t)"
+  },
+  "u": {
+   "font": "futural",
+   "key": "u",
+   "chamfer": 0.0504,
+   "margin": 0.0073,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was gothitt/u)"
+  },
+  "v": {
+   "font": "futural",
+   "key": "v",
+   "chamfer": 0.063,
+   "margin": 0.019,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was gothgrt/v)"
+  },
+  "w": {
+   "font": "futural",
+   "key": "w",
+   "chamfer": 0.0541,
+   "margin": 0.0028,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was gothgrt/w)"
+  },
+  "x": {
+   "font": "futural",
+   "key": "x",
+   "chamfer": 0.0481,
+   "margin": 0.0012,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was timesi/x)"
+  },
+  "y": {
+   "font": "futural",
+   "key": "y",
+   "chamfer": 0.0535,
+   "margin": 0.003,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was gothgrt/y)"
+  },
+  "z": {
+   "font": "futural",
+   "key": "z",
+   "chamfer": 0.031,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "|": {
+   "font": "futural",
+   "key": "|",
+   "chamfer": 0.0,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepG visual override (was cursive/|)"
+  },
+  "Γ": {
+   "font": "greekc",
+   "key": "C",
+   "chamfer": 0.0527,
+   "margin": 0.0219,
+   "simplex": false,
+   "duplex_collapsed": false
+  },
+  "Δ": {
+   "font": "cursive",
+   "key": "D",
+   "chamfer": 0.0643,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "Θ": {
+   "font": "greekc",
+   "key": "H",
+   "chamfer": 0.0362,
+   "margin": 0.0022,
+   "simplex": false,
+   "duplex_collapsed": false
+  },
+  "Λ": {
+   "font": "greekc",
+   "key": "K",
+   "chamfer": 0.0572,
+   "margin": 0.008,
+   "simplex": false,
+   "duplex_collapsed": false
+  },
+  "Ξ": {
+   "font": "greeks",
+   "key": "N",
+   "chamfer": 0.029,
+   "margin": 0.0268,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "Π": {
+   "font": "timesi",
+   "key": "P",
+   "chamfer": 0.0542,
+   "margin": 0.0041,
+   "simplex": false,
+   "duplex_collapsed": false
+  },
+  "Σ": {
+   "font": "greeks",
+   "key": "R",
+   "chamfer": 0.041,
+   "margin": 0.0067,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "Φ": {
+   "font": "greekc",
+   "key": "U",
+   "chamfer": 0.0288,
+   "margin": 0.0104,
+   "simplex": false,
+   "duplex_collapsed": false
+  },
+  "Ψ": {
+   "font": "gothgrt",
+   "key": "W",
+   "chamfer": 0.0519,
+   "margin": 0.0016,
+   "simplex": false,
+   "duplex_collapsed": false
+  },
+  "Ω": {
+   "font": "greeks",
+   "key": "X",
+   "chamfer": 0.0511,
+   "margin": 0.0056,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "α": {
+   "font": "timesr",
+   "key": "a",
+   "chamfer": 0.0333,
+   "margin": 0.0046,
+   "simplex": false,
+   "duplex_collapsed": false
+  },
+  "β": {
+   "font": "greeks",
+   "key": "b",
+   "chamfer": 0.0598,
+   "margin": 0.0047,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "δ": {
+   "font": "greekc",
+   "key": "d",
+   "chamfer": 0.0415,
+   "margin": 0.009,
+   "simplex": false,
+   "duplex_collapsed": false
+  },
+  "ε": {
+   "font": "greeks",
+   "key": "e",
+   "chamfer": 0.0279,
+   "margin": 0.0084,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "ζ": {
+   "font": "greeks",
+   "key": "f",
+   "chamfer": 0.0418,
+   "margin": 0.0094,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "η": {
+   "font": "greeks",
+   "key": "g",
+   "chamfer": 0.052,
+   "margin": 0.005,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "θ": {
+   "font": "greekc",
+   "key": "h",
+   "chamfer": 0.0525,
+   "margin": 0.0058,
+   "simplex": false,
+   "duplex_collapsed": false
+  },
+  "ι": {
+   "font": "greeks",
+   "key": "i",
+   "chamfer": 0.0449,
+   "margin": 0.0054,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "κ": {
+   "font": "gothitt",
+   "key": "j",
+   "chamfer": 0.053,
+   "margin": 0.0049,
+   "simplex": false,
+   "duplex_collapsed": false
+  },
+  "λ": {
+   "font": "greeks",
+   "key": "k",
+   "chamfer": 0.0656,
+   "margin": 0.0104,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "μ": {
+   "font": "futural",
+   "key": "l",
+   "chamfer": 0.0554,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "ν": {
+   "font": "greeks",
+   "key": "m",
+   "chamfer": 0.0319,
+   "margin": 0.0006,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "ξ": {
+   "font": "greeks",
+   "key": "n",
+   "chamfer": 0.0419,
+   "margin": 0.0025,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "ο": {
+   "font": "greeks",
+   "key": "o",
+   "chamfer": 0.0312,
+   "margin": 0.0065,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "π": {
+   "font": "greekc",
+   "key": "p",
+   "chamfer": 0.0598,
+   "margin": 0.0016,
+   "simplex": false,
+   "duplex_collapsed": true
+  },
+  "ρ": {
+   "font": "gothgrt",
+   "key": "q",
+   "chamfer": 0.0617,
+   "margin": 0.0115,
+   "simplex": false,
+   "duplex_collapsed": false
+  },
+  "σ": {
+   "font": "greeks",
+   "key": "r",
+   "chamfer": 0.031,
+   "margin": 0.0075,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "τ": {
+   "font": "greekc",
+   "key": "s",
+   "chamfer": 0.0413,
+   "margin": 0.0029,
+   "simplex": false,
+   "duplex_collapsed": true
+  },
+  "υ": {
+   "font": "timesr",
+   "key": "t",
+   "chamfer": 0.071,
+   "margin": 0.0074,
+   "simplex": false,
+   "duplex_collapsed": false
+  },
+  "φ": {
+   "font": "greekc",
+   "key": "u",
+   "chamfer": 0.0423,
+   "margin": 0.0015,
+   "simplex": false,
+   "duplex_collapsed": false
+  },
+  "χ": {
+   "font": "greekc",
+   "key": "v",
+   "chamfer": 0.0575,
+   "margin": 0.0026,
+   "simplex": false,
+   "duplex_collapsed": false
+  },
+  "ψ": {
+   "font": "cursive",
+   "key": "w",
+   "chamfer": 0.0477,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "ω": {
+   "font": "greeks",
+   "key": "x",
+   "chamfer": 0.0629,
+   "margin": 0.0057,
+   "simplex": true,
+   "duplex_collapsed": false
+  },
+  "^": {
+   "font": "futural",
+   "key": "^",
+   "chamfer": 0.0,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepK: added (missing from stroke_map; fallback chain picked gothitt stylized glyph)"
+  },
+  "_": {
+   "font": "futural",
+   "key": "_",
+   "chamfer": 0.0,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepK: added (missing from stroke_map; fallback chain picked gothitt stylized glyph)"
+  },
+  "~": {
+   "font": "futural",
+   "key": "~",
+   "chamfer": 0.0,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepK: added (missing from stroke_map; fallback chain picked gothitt stylized glyph)"
+  },
+  "{": {
+   "font": "futural",
+   "key": "{",
+   "chamfer": 0.0,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepK: added (missing from stroke_map; fallback chain picked gothitt stylized glyph)"
+  },
+  "}": {
+   "font": "futural",
+   "key": "}",
+   "chamfer": 0.0,
+   "margin": 0.0,
+   "simplex": true,
+   "duplex_collapsed": false,
+   "manual": "stepK: added (missing from stroke_map; fallback chain picked gothitt stylized glyph)"
+  }
+ }
+}

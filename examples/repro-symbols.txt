@@ -1,0 +1,5 @@
+· 定义：D⊂R，对每个 x∈D 按法则 f 有唯一 y 对应，记 y=f(x)。两要素：定义域、对应法则。
+· 常见定义域：分母≠0；偶次根式≥0；对数真数>0；arcsin/arccos 要求 |x|≤1；tan x 要求 cos x≠0。
+· 基本初等函数：幂 y=x^α；指数 y=a^x(a>0,a≠1)；对数 y=log_a x；三角 sin/cos/tan/cot/sec/csc；反三角 arcsin/arccos/arctan/arccot。
+和差化积：sinα ± sinβ = 2sin((α±β)/2)cos((α∓β)/2)
+cosα + cosβ = 2cos((α+β)/2)cos((α−β)/2)；cosα − cosβ = −2sin((α+β)/2)sin((α−β)/2)
